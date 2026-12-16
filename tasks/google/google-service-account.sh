@@ -105,10 +105,9 @@ print_handoff() {
 	echo
 	info "Done."
 	echo "Key file:  ${key_file}"
-	echo "Share docs with:  ${email}  (Viewer)"
 	echo
 	echo "Next:"
-	echo "  1. Store the key file in the password manager for this project and share it with contributors."
+	echo "  1. Store the key file in the Drive folder for this project and share it with contributors."
 	echo "  2. Each contributor saves it OUTSIDE the repo and adds to .env:"
 	echo "       GOOGLE_APPLICATION_CREDENTIALS=~/.config/pudding-google/$(basename "$key_file")"
 	echo "  3. Share each private Doc/Sheet with ${email} as Viewer."
@@ -163,7 +162,7 @@ cmd_rotate() {
 	done
 
 	print_handoff "$email" "$key_file"
-	warn "Old keys no longer work. Replace the key in the password manager."
+	warn "Old keys no longer work. Replace the key in Drive."
 }
 
 cmd_delete() {

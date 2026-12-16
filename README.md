@@ -99,9 +99,10 @@ For locally hosted fonts, simply add the font to the `static/assets` folder and 
 
 **Contributors**
 
-- Get this project's service account key file from the password manager. Save it **outside the repo**, e.g. in `~/.config/pudding-google/`.
+- Get this project's service account key file from Drive. Save it **outside the repo**, e.g. in `~/.config/pudding-google/`.
 - Copy `.env.example` to `.env` and set `GOOGLE_APPLICATION_CREDENTIALS` to the key file's path.
 - Share each Doc/Sheet with the project's service account email as Viewer. The email is the `client_email` in the key file, and the error message shows it if a file isn't shared.
+  - Eg. Share with `pudding-freelancers@pudding-gdocs.iam.gserviceaccount.com` or `pudding-staff@pudding-gdocs.iam.gserviceaccount.com`
 - Add the files to `google.config.js`. Grab each ID from the address bar, e.g. "...com/document/d/**1IiA5a5iCjbjOYvZVgPcjGzMy5PyfCzpPF-LnQdCdFI0**/edit". For a Sheet, include the tab's `gid` from the URL too. Files don't need "Anyone with the link" sharing.
   - Docs are parsed with ArchieML. Links, bold, italic and underline come through as HTML. To keep styling off ArchieML keys and markers like `[+body]`, set them in the **Consolas** font: Consolas text is never wrapped in HTML tags. Keys are camelCased (`hed-text` becomes `hedText`).
   - Sheets are saved as JSON: an array of objects keyed by the header row, with headers camelCased (`Start Date` becomes `startDate`). Numbers and booleans stay typed, and empty cells are `null`. A `.csv` filepath is saved as `.json` instead (e.g. `src/data/test.csv` becomes `src/data/test.json`). Extra options:
@@ -120,7 +121,7 @@ Needs [`gcloud`](https://cloud.google.com/sdk/docs/install), logged in with acce
 - `npm run gdoc:setup -- rotate <project-name>` replaces the key, for example when a contributor leaves. The old key stops working.
 - `npm run gdoc:setup -- delete <project-name>` removes the service account when the project wraps. This also frees up space under Google Cloud's limit of 100 service accounts per project.
 - `npm run gdoc:setup -- list` lists the existing service accounts.
-- `npm run gdoc:setup -- init` only needs to run once. It turns on the Docs and Sheets APIs.
+- `npm run gdoc:setup -- init` only needs to run once if setting up a new Google Cloud Project to turn on the Docs and Sheets APIs.
 
 ### Legacy plain-text fetch (`npm run gdoc-legacy`)
 

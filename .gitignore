@@ -6,4 +6,4 @@ build
 functions
 .env
 # Google service account keys (keep them outside the repo)
-*-sa-key.json
+*-key.json
