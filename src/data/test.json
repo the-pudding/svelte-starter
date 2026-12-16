@@ -1,0 +1,12 @@
+[
+  {
+    "name": "test",
+    "value": 2,
+    "date": 1797292800000
+  },
+  {
+    "name": "more",
+    "value": 3,
+    "date": null
+  }
+]

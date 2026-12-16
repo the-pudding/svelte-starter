@@ -1,23 +1,39 @@
 {
-	"meta": { "title": "Title TK", "description": "Description tk." },
-	"body": [
-		{
-			"section": "intro",
-			"content": [
-				{ "type": "h4", "value": "An h4 element with no attributes" },
-				{
-					"type": "text",
-					"value": "Some random text here, followed by an img tag."
-				},
-				{
-					"type": "img",
-					"value": { "src": "../assets/demo/test.jpg", "alt": "A cat" }
-				},
-				{
-					"type": "Test",
-					"value": { "label": "I’m a custom component!", "value": "50" }
-				}
-			]
-		}
-	]
+  "meta": {
+    "title": "Title TK",
+    "description": "Description tk."
+  },
+  "body": [
+    {
+      "section": "intro",
+      "content": [
+        {
+          "type": "h4",
+          "value": "An h4 element with no attributes"
+        },
+        {
+          "type": "text",
+          "value": "## This is a markdown h2"
+        },
+        {
+          "type": "text",
+          "value": "<strong>Some random text here</strong>, followed by an img tag. “I am a quoted piece of text!”  I want to <div class=\"highlight\">highlight this text</div> but not this text."
+        },
+        {
+          "type": "img",
+          "value": {
+            "src": "../assets/demo/test.jpg",
+            "alt": "A cat"
+          }
+        },
+        {
+          "type": "Test",
+          "value": {
+            "label": "I’m a custom component!",
+            "value": "50"
+          }
+        }
+      ]
+    }
+  ]
 }

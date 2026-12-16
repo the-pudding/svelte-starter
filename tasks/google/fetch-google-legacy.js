@@ -1,6 +1,8 @@
+// Legacy plain-text fetch: `npm run gdoc-legacy`. Docs lose their formatting and
+// must be shared as "Anyone with the link". `npm run gdoc` is the default (fetch-google-json.js).
 import fs from "fs";
 import archieml from "archieml";
-import docs from "../google.config.js";
+import docs from "../../google.config.js";
 
 const CWD = process.cwd();
 
